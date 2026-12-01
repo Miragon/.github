@@ -7,16 +7,19 @@ Consulting is what we do all day — architecture, training, organizational desi
 - ⚙️ **Codegen Tooling** — turning BPMN models into type-safe code, like [bpmn-to-code](https://github.com/Miragon/bpmn-to-code)
 - 🛠️ **Dev & CI Tooling** — the smaller things that make our own pipelines better, such as [pin-npm-dependencies](https://github.com/Miragon/pin-npm-dependencies)
 
+All tools with their docs are on [miragon.io/tools](https://miragon.io/tools/).
+
 Want to roll one out across your whole company? We'll help with the rollout — and build the custom features your team needs along the way.
 
 ## Stuck somewhere?
 
 Got an annoying manual process, architecture, or organizational problem? Tell us about it — we'll help you figure out what's going on and fix it with your team.
 
-- 📩 **[Get in touch](https://www.miragon.io/kontakt)** — and spend a day with us to analyze the problem together
+- 📩 **[Get in touch](https://miragon.io/kontakt/)** — and spend a day with us to analyze the problem together
+- 🎓 **[Trainings](https://miragon.io/trainings/)** — BPMN, Camunda 8, CIB seven and Operaton
 
 ## Get involved
 
-If you want to find out more about us, visit [miragon.io](https://www.miragon.io).
+If you want to find out more about us, visit [miragon.io](https://miragon.io/).
 
-📍 Augsburg, Germany · 💼 [Careers](https://www.miragon.io/karriere) · 🔗 [LinkedIn](https://www.linkedin.com/company/miragon-io)
+📍 Augsburg, Germany · 💼 [Careers](https://miragon.io/karriere/) · 🔗 [LinkedIn](https://www.linkedin.com/company/miragon-io)
