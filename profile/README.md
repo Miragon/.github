@@ -20,6 +20,8 @@ Got an annoying manual process, architecture, or organizational problem? Tell us
 
 ## Get involved
 
+If our tools save you time, we'd appreciate it if you give them a star on GitHub or [sponsor our open source work](https://github.com/sponsors/Miragon).
+
 If you want to find out more about us, visit [miragon.io](https://miragon.io/).
 
 📍 Augsburg, Germany · 💼 [Careers](https://miragon.io/karriere/) · 🔗 [LinkedIn](https://www.linkedin.com/company/miragon-io)
