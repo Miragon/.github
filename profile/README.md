@@ -5,7 +5,7 @@ Consulting is what we do all day — architecture, training, organizational desi
 - 🧩 **Modeling Tools** — from BPMN to Wardley Maps, e.g. [bpmn-modeler](https://github.com/Miragon/bpmn-modeler), [modeler-suite](https://github.com/Miragon/modeler-suite)
 - 🤖 **AI & MCP Tooling** — connecting LLMs to real process automation, for example [mcp-toolkit](https://github.com/Miragon/mcp-toolkit), [Pulse](https://github.com/Miragon/pulse)
 - ⚙️ **Codegen Tooling** — turning BPMN models into type-safe code, like [bpmn-to-code](https://github.com/Miragon/bpmn-to-code)
-- 🛠️ **Dev & CI Tooling** — the smaller things that make our own pipelines better, such as [pin-npm-dependencies](https://github.com/Miragon/pin-npm-dependencies)
+- 🛠️ **Dev & CI Tooling** — the smaller things that make our own pipelines better, such as our [GitHub Actions](https://github.com/Miragon/actions)
 
 All tools with their docs are on [miragon.io/tools](https://miragon.io/tools/).
 
